@@ -1,22 +1,6 @@
 /* Fonts */
 
 @font-face {
-  font-family: "Geist";
-  font-display: swap;
-  font-style: normal;
-  font-weight: 400;
-  src: url(../assets/fonts/Geist-Regular.woff2) format("woff");
-}
-
-@font-face {
-  font-family: "Geist";
-  font-display: swap;
-  font-style: normal;
-  font-weight: 700;
-  src: url(../assets/fonts/Geist-SemiBold.woff2) format("woff2");
-}
-
-@font-face {
   font-family: "Geist Pixel";
   font-display: swap;
   font-style: normal;
@@ -25,11 +9,27 @@
 }
 
 @font-face {
-  font-family: "Geist Mono";
+  font-family: "Ronzino";
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  src: url(../assets/fonts/Ronzino-Regular.woff2) format("woff2");
+}
+
+@font-face {
+  font-family: "Ronzino";
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+  src: url(../assets/fonts/Ronzino-Bold.woff2) format("woff2");
+}
+
+@font-face {
+  font-family: "Necto Mono";
   font-display: swap;
   font-style: normal;
   font-weight: 100 900;
-  src: url(../assets/fonts/GeistMono-Regular.woff2) format("woff");
+  src: url(../assets/fonts/NectoMono-Regular.woff2) format("woff");
 }
 
 /* Semantics */
@@ -37,8 +37,8 @@
 :root {
 
   --font-family-display: Geist Pixel, "Helvetica Neue", "Helvetica", "Arial", "sans-serif";
-  --font-family-default: Geist, "Helvetica Neue", "Helvetica", "Arial", "sans-serif";
-  --font-family-mono: Geist Mono, "monospace";
+  --font-family-default: Ronzino, "Helvetica Neue", "Helvetica", "Arial", "sans-serif";
+  --font-family-mono: Necto Mono, "monospace";
 
   --font-weight-light: 300;
   --font-weight-regular: 400;
